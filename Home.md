@@ -1,1 +1,5 @@
-Welcome to the myrubyprograms wiki!
+# RubyLearning Core Course Notes
+
+Batch taken was Core Batch 62.
+
+
